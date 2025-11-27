@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #e6d1c2;
+}
+
+.container {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  padding: 20px 0;
+}
+
+.header__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: #000;
+  font-size: 18px;
+}
+
+.logo h1 {
+  font-size: 48px;
+  letter-spacing: 5px;
+  text-align: center;
+}
+
+.logo h2 {
+  font-size: 36px;
+  text-align: center;
+  margin-top: -10px;
+}
+
+.icons .icon {
+  margin-left: 15px;
+  font-size: 20px;
+}
+
+.categories {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+.card {
+  position: relative;
+  width: 350px;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+.label {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  padding: 10px 20px;
+  font-weight: bold;
+}
+
+.advantages {
+  margin-top: 80px;
+}
+
+.advantages__grid {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.advantage {
+  width: 30%;
+}
+
+.adv-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.footer {
+  text-align: center;
+  padding: 30px;
+  margin-top: 50px;
+  font-size: 14px;
+}
